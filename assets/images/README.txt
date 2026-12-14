@@ -1,0 +1,1 @@
+Optional image assets folder. The interface is CSS-generated and needs no external images.\n

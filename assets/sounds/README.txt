@@ -1,0 +1,1 @@
+Sound assets folder. Sound is disabled in this offline build; the sound preference toggle is included.\n

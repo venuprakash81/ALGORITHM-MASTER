@@ -1,0 +1,1 @@
+Icons are rendered with native emoji and CSS so the project works offline without external image assets.\n
