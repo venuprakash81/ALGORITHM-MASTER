@@ -20,4 +20,3 @@ Each game has exactly 500 level entries. Level 1 is initially available; clearin
 
 ## Notes
 Puzzle generation is deterministic: a level number always regenerates the same puzzle. All algorithms run locally. No external libraries are used. The game does not play audio; the sound control is a preference toggle reserved for future sound assets.
-"# ALGORITHM-MASTER" 
